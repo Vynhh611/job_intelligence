@@ -47927,5 +47927,43 @@
       "reopen_count": 0,
       "last_missing_check_at": "2026-11-27T21:40:29.957850+00:00"
     }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000163974219",
+    "at": "2026-11-29T20:58:05.040535+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:AccorHotel:744000163974219",
+      "source_key": "smartrecruiters:AccorHotel",
+      "company": "Accor Vietnam",
+      "title": "Assistant Learning and Development Manager",
+      "location": "phú quốc, Kien Giang, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000163974219",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/AccorHotel",
+      "source_published_at": "2026-11-27T07:40:03.393Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-11-27T09:08:18.873585+00:00",
+      "last_seen": "2026-11-29T07:59:17.644351+00:00",
+      "last_checked_at": "2026-11-29T07:59:17.644351+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000164174339",
+    "at": "2026-11-29T20:58:05.040535+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000164174249",
+    "at": "2026-11-29T20:58:05.040535+00:00",
+    "event": "first_seen",
+    "previous": null
   }
 ]
