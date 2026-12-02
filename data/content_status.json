@@ -1,5 +1,14 @@
 {
-  "checked_at": "2026-12-01T03:15:31.810424+00:00",
-  "descriptions": 1452,
-  "errors": []
+  "checked_at": "2026-12-02T03:39:36.262498+00:00",
+  "descriptions": 1471,
+  "errors": [
+    {
+      "id": "discovery:lever:ninjavan:a927544b-414a-4a49-8ecc-c866c33bccac",
+      "error": "HTTPError"
+    },
+    {
+      "id": "discovery:lever:ninjavan:1927f397-9101-451c-bba7-0fa82c60f1e6",
+      "error": "HTTPError"
+    }
+  ]
 }
