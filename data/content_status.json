@@ -1,10 +1,5 @@
 {
-  "checked_at": "2026-12-03T08:20:14.364140+00:00",
-  "descriptions": 1485,
-  "errors": [
-    {
-      "id": "discovery:ashby:airwallex:6951af84-e9f9-45d8-a2dd-95daa4227a67",
-      "error": "KeyError"
-    }
-  ]
+  "checked_at": "2026-12-04T08:11:47.631630+00:00",
+  "descriptions": 1501,
+  "errors": []
 }
