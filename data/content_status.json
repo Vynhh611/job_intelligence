@@ -1,18 +1,5 @@
 {
-  "checked_at": "2026-12-04T21:13:55.803172+00:00",
+  "checked_at": "2026-12-05T08:30:18.954323+00:00",
   "descriptions": 1503,
-  "errors": [
-    {
-      "id": "discovery:lever:lalamove:e3df6bce-693b-4017-bdd0-593fe6bf0784",
-      "error": "HTTPError"
-    },
-    {
-      "id": "discovery:lever:lalamove:7c7f5956-4ffa-47d5-b7eb-a471581c8ba0",
-      "error": "HTTPError"
-    },
-    {
-      "id": "discovery:lever:lalamove:1c1dd45a-9db3-4e6e-b7b2-5e28b4d7eba0",
-      "error": "HTTPError"
-    }
-  ]
+  "errors": []
 }
