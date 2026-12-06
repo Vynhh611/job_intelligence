@@ -53444,5 +53444,37 @@
     "at": "2026-12-06T08:16:54.885444+00:00",
     "event": "first_seen",
     "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000153683565",
+    "at": "2026-12-06T20:58:02.676942+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:AccorHotel:744000153683565",
+      "source_key": "smartrecruiters:AccorHotel",
+      "company": "Accor Vietnam",
+      "title": "Sommelier",
+      "location": "Phu Quoc, An Giang, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000153683565",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/AccorHotel",
+      "source_published_at": "2026-10-06T07:50:24.178Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-10-06T18:39:08.828046+00:00",
+      "last_seen": "2026-12-06T08:16:54.885444+00:00",
+      "last_checked_at": "2026-12-06T08:16:54.885444+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000165536369",
+    "at": "2026-12-06T20:58:02.676942+00:00",
+    "event": "first_seen",
+    "previous": null
   }
 ]
