@@ -53432,5 +53432,17 @@
       "reopen_count": 0,
       "last_missing_check_at": "2026-12-04T21:13:48.233899+00:00"
     }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000165534529",
+    "at": "2026-12-06T08:16:54.885444+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000165533639",
+    "at": "2026-12-06T08:16:54.885444+00:00",
+    "event": "first_seen",
+    "previous": null
   }
 ]
