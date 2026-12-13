@@ -56972,5 +56972,43 @@
       "reopen_count": 0,
       "last_missing_check_at": "2026-12-12T09:56:33.179905+00:00"
     }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000162212839",
+    "at": "2026-12-13T22:20:14.753953+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:AccorHotel:744000162212839",
+      "source_key": "smartrecruiters:AccorHotel",
+      "company": "Accor Vietnam",
+      "title": "Manager, People Development (L&D Manager - Vietnamese Local Only)",
+      "location": "Phu Quoc, An Giang, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000162212839",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/AccorHotel",
+      "source_published_at": "2026-11-18T02:08:18.774Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-11-18T07:58:40.591644+00:00",
+      "last_seen": "2026-12-13T04:56:09.151584+00:00",
+      "last_checked_at": "2026-12-13T04:56:09.151584+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000166825219",
+    "at": "2026-12-13T22:20:14.753953+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000166825119",
+    "at": "2026-12-13T22:20:14.753953+00:00",
+    "event": "first_seen",
+    "previous": null
   }
 ]
