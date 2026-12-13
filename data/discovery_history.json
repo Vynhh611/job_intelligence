@@ -56918,5 +56918,59 @@
     "at": "2026-12-12T09:56:33.179905+00:00",
     "event": "first_seen",
     "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:SGS:744000161042464",
+    "at": "2026-12-13T04:56:09.151584+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:SGS:744000161042464",
+      "source_key": "smartrecruiters:SGS",
+      "company": "SGS Vietnam",
+      "title": "Young Talent Trainee - Connectivity & Products",
+      "location": "Multiple Locations, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/SGS/744000161042464",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/SGS",
+      "source_published_at": "2026-11-11T08:46:44.592Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-11-11T19:53:42.267211+00:00",
+      "last_seen": "2026-12-11T15:52:01.228847+00:00",
+      "last_checked_at": "2026-12-12T09:56:33.179905+00:00",
+      "status": "active",
+      "missed_successful_checks": 1,
+      "reopen_count": 0,
+      "last_missing_check_at": "2026-12-12T09:56:33.179905+00:00"
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000162027280",
+    "at": "2026-12-13T04:56:09.151584+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:AccorHotel:744000162027280",
+      "source_key": "smartrecruiters:AccorHotel",
+      "company": "Accor Vietnam",
+      "title": "Reservations Manager– Based in Ho Chi Minh City",
+      "location": "Ho Chi Minh City, Vung Tau Ward, Ho Chi Minh City, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000162027280",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/AccorHotel",
+      "source_published_at": "2026-11-17T09:16:05.979Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-11-17T21:22:32.646672+00:00",
+      "last_seen": "2026-12-11T15:52:01.228847+00:00",
+      "last_checked_at": "2026-12-12T09:56:33.179905+00:00",
+      "status": "active",
+      "missed_successful_checks": 1,
+      "reopen_count": 0,
+      "last_missing_check_at": "2026-12-12T09:56:33.179905+00:00"
+    }
   }
 ]
