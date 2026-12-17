@@ -60014,5 +60014,169 @@
     "at": "2026-12-17T06:41:14.284222+00:00",
     "event": "first_seen",
     "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000166591956",
+    "at": "2026-12-17T13:50:12.600414+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:AccorHotel:744000166591956",
+      "source_key": "smartrecruiters:AccorHotel",
+      "company": "Accor Vietnam",
+      "title": "Managing Director's Personal Chauffer (Personal Driver - Vietnamese Local Only)",
+      "location": "Phu Quoc, An Giang, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000166591956",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/AccorHotel",
+      "source_published_at": "2026-12-11T07:46:49.758Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-12-11T15:52:01.228847+00:00",
+      "last_seen": "2026-12-17T06:41:14.284222+00:00",
+      "last_checked_at": "2026-12-17T06:41:14.284222+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:Grab:744000167107145",
+    "at": "2026-12-17T13:50:12.600414+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:Grab:744000167107145",
+      "source_key": "smartrecruiters:Grab",
+      "company": "Grab",
+      "title": "Associate, Business Development",
+      "location": "HCMC, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000167107145",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://www.grab.careers/en/jobs/",
+      "source_published_at": "2026-12-15T08:57:39.260Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-12-15T14:27:51.763369+00:00",
+      "last_seen": "2026-12-16T21:25:22.932623+00:00",
+      "last_checked_at": "2026-12-17T06:41:14.284222+00:00",
+      "status": "active",
+      "missed_successful_checks": 1,
+      "reopen_count": 0,
+      "last_missing_check_at": "2026-12-17T06:41:14.284222+00:00"
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:Grab:744000166882489",
+    "at": "2026-12-17T13:50:12.600414+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:Grab:744000166882489",
+      "source_key": "smartrecruiters:Grab",
+      "company": "Grab",
+      "title": "Associate, Commercial Planning - Enterprise",
+      "location": "HCMC, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166882489",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://www.grab.careers/en/jobs/",
+      "source_published_at": "2026-12-14T07:18:38.306Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-12-14T14:56:45.831478+00:00",
+      "last_seen": "2026-12-16T21:25:22.932623+00:00",
+      "last_checked_at": "2026-12-17T06:41:14.284222+00:00",
+      "status": "active",
+      "missed_successful_checks": 1,
+      "reopen_count": 0,
+      "last_missing_check_at": "2026-12-17T06:41:14.284222+00:00"
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:Grab:744000147846689",
+    "at": "2026-12-17T13:50:12.600414+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:Grab:744000147846689",
+      "source_key": "smartrecruiters:Grab",
+      "company": "Grab",
+      "title": "Software Engineer, Backend",
+      "location": "HCMC, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000147846689",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://www.grab.careers/en/jobs/",
+      "source_published_at": "2026-09-07T06:51:59.890Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-09-29T07:00:20.921064+00:00",
+      "last_seen": "2026-12-16T21:25:22.932623+00:00",
+      "last_checked_at": "2026-12-17T06:41:14.284222+00:00",
+      "status": "active",
+      "missed_successful_checks": 1,
+      "reopen_count": 0,
+      "last_missing_check_at": "2026-12-17T06:41:14.284222+00:00"
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000164986785",
+    "at": "2026-12-17T13:50:12.600414+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:BoschGroup:744000164986785",
+      "source_key": "smartrecruiters:BoschGroup",
+      "company": "Bosch Vietnam",
+      "title": "AI Engineer Intern",
+      "location": "Ho Chi Minh, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164986785",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/BoschGroup",
+      "source_published_at": "2026-12-03T09:22:27.909Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-12-04T08:11:40.810175+00:00",
+      "last_seen": "2026-12-16T21:25:22.932623+00:00",
+      "last_checked_at": "2026-12-17T06:41:14.284222+00:00",
+      "status": "active",
+      "missed_successful_checks": 1,
+      "reopen_count": 0,
+      "last_missing_check_at": "2026-12-17T06:41:14.284222+00:00"
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000167642602",
+    "at": "2026-12-17T13:50:12.600414+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000167635345",
+    "at": "2026-12-17T13:50:12.600414+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000167636279",
+    "at": "2026-12-17T13:50:12.600414+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000167636169",
+    "at": "2026-12-17T13:50:12.600414+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000167621269",
+    "at": "2026-12-17T13:50:12.600414+00:00",
+    "event": "first_seen",
+    "previous": null
   }
 ]
