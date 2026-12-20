@@ -61667,5 +61667,11 @@
       "reopen_count": 0,
       "last_missing_check_at": "2026-12-18T13:26:47.820001+00:00"
     }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:SikaAG:744000168042419",
+    "at": "2026-12-20T21:57:21.470455+00:00",
+    "event": "first_seen",
+    "previous": null
   }
 ]
