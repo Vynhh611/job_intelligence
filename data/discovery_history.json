@@ -61673,5 +61673,203 @@
     "at": "2026-12-20T21:57:21.470455+00:00",
     "event": "first_seen",
     "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:Grab:744000155932615",
+    "at": "2026-12-21T06:26:26.765736+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:Grab:744000155932615",
+      "source_key": "smartrecruiters:Grab",
+      "company": "Grab",
+      "title": "Lead Product Manager, Data Platform",
+      "location": "HCMC, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000155932615",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://www.grab.careers/en/jobs/",
+      "source_published_at": "2026-10-16T08:01:18.146Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-10-16T11:56:36.909769+00:00",
+      "last_seen": "2026-12-20T21:57:21.470455+00:00",
+      "last_checked_at": "2026-12-20T21:57:21.470455+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000165920789",
+    "at": "2026-12-21T06:26:26.765736+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:BoschGroup:744000165920789",
+      "source_key": "smartrecruiters:BoschGroup",
+      "company": "Bosch Vietnam",
+      "title": "AI Engineer Intern (6-month fulltime Internship)",
+      "location": "Ho Chi Minh, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165920789",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/BoschGroup",
+      "source_published_at": "2026-12-08T07:52:52.916Z",
+      "employment_type": "Intern",
+      "workplace_type": "On-site",
+      "first_seen": "2026-12-08T19:07:32.161479+00:00",
+      "last_seen": "2026-12-20T21:57:21.470455+00:00",
+      "last_checked_at": "2026-12-20T21:57:21.470455+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000165697419",
+    "at": "2026-12-21T06:26:26.765736+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:BoschGroup:744000165697419",
+      "source_key": "smartrecruiters:BoschGroup",
+      "company": "Bosch Vietnam",
+      "title": "[EPC2] Embedded Software Engineer Intern",
+      "location": "Ho Chi Minh, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165697419",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/BoschGroup",
+      "source_published_at": "2026-12-07T08:59:55.882Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-12-07T09:00:52.862939+00:00",
+      "last_seen": "2026-12-20T21:57:21.470455+00:00",
+      "last_checked_at": "2026-12-20T21:57:21.470455+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000165694465",
+    "at": "2026-12-21T06:26:26.765736+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:BoschGroup:744000165694465",
+      "source_key": "smartrecruiters:BoschGroup",
+      "company": "Bosch Vietnam",
+      "title": "[EPC1] Embedded Software Engineer Intern",
+      "location": "Ho Chi Minh, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165694465",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/BoschGroup",
+      "source_published_at": "2026-12-07T08:59:19.895Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-12-07T09:00:52.862939+00:00",
+      "last_seen": "2026-12-20T21:57:21.470455+00:00",
+      "last_checked_at": "2026-12-20T21:57:21.470455+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000163800997",
+    "at": "2026-12-21T06:26:26.765736+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:BoschGroup:744000163800997",
+      "source_key": "smartrecruiters:BoschGroup",
+      "company": "Bosch Vietnam",
+      "title": "[Bosch HcP - Internship] Production Engineering Intern (MFO)",
+      "location": "An Phuoc Commune, Dong Nai, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163800997",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/BoschGroup",
+      "source_published_at": "2026-11-26T02:47:59.874Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-11-26T08:56:11.463132+00:00",
+      "last_seen": "2026-12-20T21:57:21.470455+00:00",
+      "last_checked_at": "2026-12-20T21:57:21.470455+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000159548369",
+    "at": "2026-12-21T06:26:26.765736+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:BoschGroup:744000159548369",
+      "source_key": "smartrecruiters:BoschGroup",
+      "company": "Bosch Vietnam",
+      "title": "[Bosch R&D – Internship] Simulation Engineering Intern",
+      "location": "Ho Chi Minh City, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159548369",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/BoschGroup",
+      "source_published_at": "2026-11-04T05:33:14.925Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-11-04T07:00:04.666516+00:00",
+      "last_seen": "2026-12-20T21:57:21.470455+00:00",
+      "last_checked_at": "2026-12-20T21:57:21.470455+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000168134419",
+    "at": "2026-12-21T06:26:26.765736+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000168058164",
+    "at": "2026-12-21T06:26:26.765736+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000168161719",
+    "at": "2026-12-21T06:26:26.765736+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000168141499",
+    "at": "2026-12-21T06:26:26.765736+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000168139551",
+    "at": "2026-12-21T06:26:26.765736+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000168138987",
+    "at": "2026-12-21T06:26:26.765736+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:Grab:744000168116309",
+    "at": "2026-12-21T06:26:26.765736+00:00",
+    "event": "first_seen",
+    "previous": null
   }
 ]
