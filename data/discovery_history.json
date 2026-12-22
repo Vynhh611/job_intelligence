@@ -62463,5 +62463,383 @@
       "reopen_count": 0,
       "last_missing_check_at": "2026-12-21T16:18:22.216003+00:00"
     }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:SGS:744000142506459",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:SGS:744000142506459",
+      "source_key": "smartrecruiters:SGS",
+      "company": "SGS Vietnam",
+      "title": "Lab Technician - Micro Lab",
+      "location": "Ho Chi Minh City, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/SGS/744000142506459",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/SGS",
+      "source_published_at": "2026-08-09T06:11:01.207Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-09-29T01:21:08.218615+00:00",
+      "last_seen": "2026-12-22T01:02:33.616368+00:00",
+      "last_checked_at": "2026-12-22T01:02:33.616368+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:SGS:744000139563909",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:SGS:744000139563909",
+      "source_key": "smartrecruiters:SGS",
+      "company": "SGS Vietnam",
+      "title": "Customer Service Staff",
+      "location": "Tan Binh Industrial Zone, Ho Chi Minh City, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/SGS/744000139563909",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/SGS",
+      "source_published_at": "2026-07-24T10:15:52.066Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-09-29T01:21:08.218615+00:00",
+      "last_seen": "2026-12-22T01:02:33.616368+00:00",
+      "last_checked_at": "2026-12-22T01:02:33.616368+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000167815919",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:BoschGroup:744000167815919",
+      "source_key": "smartrecruiters:BoschGroup",
+      "company": "Bosch Vietnam",
+      "title": "[SX/EIT-MM] Embedded C++ Engineer (1-year contract)",
+      "location": "Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167815919",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/BoschGroup",
+      "source_published_at": "2026-12-18T07:21:53.717Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-12-18T13:26:47.820001+00:00",
+      "last_seen": "2026-12-22T01:02:33.616368+00:00",
+      "last_checked_at": "2026-12-22T01:02:33.616368+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000167365129",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:BoschGroup:744000167365129",
+      "source_key": "smartrecruiters:BoschGroup",
+      "company": "Bosch Vietnam",
+      "title": "Hardware Internship for High-Performance Computing Platform (3–6 Months)",
+      "location": "Ho Chi Minh, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167365129",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/BoschGroup",
+      "source_published_at": "2026-12-16T06:33:49.328Z",
+      "employment_type": "Intern",
+      "workplace_type": "On-site",
+      "first_seen": "2026-12-16T08:50:45.237611+00:00",
+      "last_seen": "2026-12-22T01:02:33.616368+00:00",
+      "last_checked_at": "2026-12-22T01:02:33.616368+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000166892019",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:BoschGroup:744000166892019",
+      "source_key": "smartrecruiters:BoschGroup",
+      "company": "Bosch Vietnam",
+      "title": "[EAA] Technical Project Manager",
+      "location": "Ho Chi Minh, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166892019",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/BoschGroup",
+      "source_published_at": "2026-12-14T08:32:37.988Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-12-14T14:56:45.831478+00:00",
+      "last_seen": "2026-12-22T01:02:33.616368+00:00",
+      "last_checked_at": "2026-12-22T01:02:33.616368+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000166370299",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:BoschGroup:744000166370299",
+      "source_key": "smartrecruiters:BoschGroup",
+      "company": "Bosch Vietnam",
+      "title": "Internship - SAP Developer (JS, Java, ABAP, Fiori, BTP)",
+      "location": "Ho Chi Minh city, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166370299",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/BoschGroup",
+      "source_published_at": "2026-12-10T04:20:11.057Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-12-10T23:35:44.998644+00:00",
+      "last_seen": "2026-12-22T01:02:33.616368+00:00",
+      "last_checked_at": "2026-12-22T01:02:33.616368+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000164729134",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:BoschGroup:744000164729134",
+      "source_key": "smartrecruiters:BoschGroup",
+      "company": "Bosch Vietnam",
+      "title": "[ICS] Internal Audit Lead (Internal Control/Risk Management)",
+      "location": "Hồ Chí Minh, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164729134",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/BoschGroup",
+      "source_published_at": "2026-12-02T06:48:59.130Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-12-03T08:20:06.645270+00:00",
+      "last_seen": "2026-12-22T01:02:33.616368+00:00",
+      "last_checked_at": "2026-12-22T01:02:33.616368+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000164466959",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:BoschGroup:744000164466959",
+      "source_key": "smartrecruiters:BoschGroup",
+      "company": "Bosch Vietnam",
+      "title": "[SX/BSV-VN] Embedded Android Intern",
+      "location": "Ho Chi Minh, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164466959",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/BoschGroup",
+      "source_published_at": "2026-12-01T05:01:33.522Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-12-02T03:39:29.759573+00:00",
+      "last_seen": "2026-12-22T01:02:33.616368+00:00",
+      "last_checked_at": "2026-12-22T01:02:33.616368+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000163812900",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:BoschGroup:744000163812900",
+      "source_key": "smartrecruiters:BoschGroup",
+      "company": "Bosch Vietnam",
+      "title": "[BSV] Embedded Software Intern (C/C++, Modeling Language)",
+      "location": "Hanoi, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163812900",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/BoschGroup",
+      "source_published_at": "2026-11-26T07:10:06.632Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-11-26T08:56:11.463132+00:00",
+      "last_seen": "2026-12-22T01:02:33.616368+00:00",
+      "last_checked_at": "2026-12-22T01:02:33.616368+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000166115002",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:AccorHotel:744000166115002",
+      "source_key": "smartrecruiters:AccorHotel",
+      "company": "Accor Vietnam",
+      "title": "People & Culture Manager",
+      "location": "Phu Quoc, An Giang, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000166115002",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/AccorHotel",
+      "source_published_at": "2026-12-09T01:44:48.866Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-12-09T12:02:04.258017+00:00",
+      "last_seen": "2026-12-22T01:02:33.616368+00:00",
+      "last_checked_at": "2026-12-22T01:02:33.616368+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:ashby:airwallex:6951af84-e9f9-45d8-a2dd-95daa4227a67",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:ashby:airwallex:6951af84-e9f9-45d8-a2dd-95daa4227a67",
+      "source_key": "ashby:airwallex",
+      "company": "Airwallex",
+      "title": "Senior Manager, Business Development, SME & Growth",
+      "location": "VN - Ho Chi Minh City",
+      "country": "Vietnam",
+      "url": "https://jobs.ashbyhq.com/airwallex/6951af84-e9f9-45d8-a2dd-95daa4227a67",
+      "source": "Ashby",
+      "record_type": "link_only",
+      "source_board_url": "https://jobs.ashbyhq.com/airwallex",
+      "source_published_at": "2026-11-17T09:51:21.974+00:00",
+      "employment_type": "FullTime",
+      "workplace_type": null,
+      "first_seen": "2026-10-16T11:56:36.909769+00:00",
+      "last_seen": "2026-12-02T03:39:29.759573+00:00",
+      "last_checked_at": "2026-12-04T08:11:40.810175+00:00",
+      "status": "closed",
+      "missed_successful_checks": 2,
+      "reopen_count": 0,
+      "last_missing_check_at": "2026-12-04T08:11:40.810175+00:00",
+      "closed_detected_at": "2026-12-04T08:11:40.810175+00:00"
+    }
+  },
+  {
+    "job_id": "discovery:lever:lalamove:176825cd-3813-44c3-83af-64a20e2cdf04",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000168457429",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000168457349",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000168457169",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000168456389",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000168451689",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000168450649",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000168450079",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000168392269",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000168384274",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000168372724",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000168341991",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000168427949",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:SGS:744000168484369",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:SGS:744000168460714",
+    "at": "2026-12-22T14:39:58.972973+00:00",
+    "event": "first_seen",
+    "previous": null
   }
 ]
