@@ -67668,5 +67668,97 @@
     "at": "2026-12-31T07:27:24.910653+00:00",
     "event": "first_seen",
     "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000169482349",
+    "at": "2026-12-31T20:16:10.448901+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:AccorHotel:744000169482349",
+      "source_key": "smartrecruiters:AccorHotel",
+      "company": "Accor Vietnam",
+      "title": "Recruitment Manager",
+      "location": "Phu Quoc, An Giang, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000169482349",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/AccorHotel",
+      "source_published_at": "2026-12-31T03:09:40.360Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-12-31T07:27:24.910653+00:00",
+      "last_seen": "2026-12-31T07:27:24.910653+00:00",
+      "last_checked_at": "2026-12-31T07:27:24.910653+00:00",
+      "status": "active",
+      "missed_successful_checks": 0,
+      "reopen_count": 0
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000169185500",
+    "at": "2026-12-31T20:16:10.448901+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:BoschGroup:744000169185500",
+      "source_key": "smartrecruiters:BoschGroup",
+      "company": "Bosch Vietnam",
+      "title": "[COR] Social Media Intern",
+      "location": "Ho Chi Minh, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169185500",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/BoschGroup",
+      "source_published_at": "2026-12-29T02:46:09.027Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-12-29T07:43:17.110146+00:00",
+      "last_seen": "2026-12-30T23:39:46.689354+00:00",
+      "last_checked_at": "2026-12-31T07:27:24.910653+00:00",
+      "status": "active",
+      "missed_successful_checks": 1,
+      "reopen_count": 0,
+      "last_missing_check_at": "2026-12-31T07:27:24.910653+00:00"
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:BoschGroup:744000168456389",
+    "at": "2026-12-31T20:16:10.448901+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:BoschGroup:744000168456389",
+      "source_key": "smartrecruiters:BoschGroup",
+      "company": "Bosch Vietnam",
+      "title": "[SX/EIT-MM] Senior Embedded Engineer (8+ years of experience)",
+      "location": "Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168456389",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/BoschGroup",
+      "source_published_at": "2026-12-22T06:13:31.369Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-12-22T14:39:58.972973+00:00",
+      "last_seen": "2026-12-30T23:39:46.689354+00:00",
+      "last_checked_at": "2026-12-31T07:27:24.910653+00:00",
+      "status": "active",
+      "missed_successful_checks": 1,
+      "reopen_count": 0,
+      "last_missing_check_at": "2026-12-31T07:27:24.910653+00:00"
+    }
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000169496179",
+    "at": "2026-12-31T20:16:10.448901+00:00",
+    "event": "first_seen",
+    "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:SGS:744000169530119",
+    "at": "2026-12-31T20:16:10.448901+00:00",
+    "event": "first_seen",
+    "previous": null
   }
 ]
