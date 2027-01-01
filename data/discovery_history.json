@@ -67760,5 +67760,32 @@
     "at": "2026-12-31T20:16:10.448901+00:00",
     "event": "first_seen",
     "previous": null
+  },
+  {
+    "job_id": "discovery:smartrecruiters:AccorHotel:744000169482349",
+    "at": "2027-01-01T07:42:21.183747+00:00",
+    "event": "snapshot",
+    "previous": {
+      "id": "discovery:smartrecruiters:AccorHotel:744000169482349",
+      "source_key": "smartrecruiters:AccorHotel",
+      "company": "Accor Vietnam",
+      "title": "Recruitment Manager",
+      "location": "Phu Quoc, An Giang, Vietnam",
+      "country": "Vietnam",
+      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000169482349",
+      "source": "SmartRecruiters",
+      "record_type": "link_only",
+      "source_board_url": "https://careers.smartrecruiters.com/AccorHotel",
+      "source_published_at": "2026-12-31T03:09:40.360Z",
+      "employment_type": "Full-time",
+      "workplace_type": "On-site",
+      "first_seen": "2026-12-31T07:27:24.910653+00:00",
+      "last_seen": "2026-12-31T07:27:24.910653+00:00",
+      "last_checked_at": "2026-12-31T20:16:10.448901+00:00",
+      "status": "active",
+      "missed_successful_checks": 1,
+      "reopen_count": 0,
+      "last_missing_check_at": "2026-12-31T20:16:10.448901+00:00"
+    }
   }
 ]
